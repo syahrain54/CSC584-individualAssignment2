@@ -2,7 +2,7 @@
 **Student Name:** Syahrain Hazwani binti Salleh
 **Student ID:** 2024214448
 ## Project Description
-This Student Profile Management System developed to manage and store student profile information. This project is enhanced from the past individual assignment. This system allows users to register, view and search student profiles. 
+This Student Profile Management System developed to manage and store student profile information. This project is enhance from the past individual assignment. This system allows users to register, view and search student profiles. 
 ## Implemented Features 
 - Add profiles
 - Save profiles
